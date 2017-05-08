@@ -1,3 +1,3 @@
-# Liro Wiki
+# Making modules
 
-Welcome to the Liro Wiki, here you will find information on how to use this gamemode base effectively.
+TODO: Module Explanation and best practicises
